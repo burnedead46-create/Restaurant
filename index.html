@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gourmet Burger & Pizza</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="app">
+        <!-- Header -->
+        <header class="app-header">
+            <div class="container header-content">
+                <div class="logo">
+                    <h1>🍔 GourmetBites</h1>
+                </div>
+                <div class="header-actions">
+                    <button id="cart-btn" class="icon-btn" aria-label="Open Cart">
+                        <span class="icon">🛒</span>
+                        <span id="cart-count" class="badge hidden">0</span>
+                    </button>
+                </div>
+            </div>
+            <div class="container search-bar-container">
+                <input type="text" id="search-input" placeholder="Search for meals..." aria-label="Search meals">
+            </div>
+            <div class="container categories-container">
+                <div id="categories-list" class="categories-list">
+                    <!-- Categories injected here -->
+                    <button class="category-chip active" data-category="all">All</button>
+                </div>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="container main-content">
+            <div id="menu-grid" class="menu-grid">
+                <!-- Menu items injected here -->
+                <div class="loading-spinner">Loading menu...</div>
+            </div>
+        </main>
+
+        <!-- Cart Drawer -->
+        <div id="cart-drawer" class="cart-drawer">
+            <div class="cart-header">
+                <h2>Your Order</h2>
+                <button id="close-cart-btn" class="icon-btn" aria-label="Close Cart">✕</button>
+            </div>
+            
+            <div class="cart-body">
+                <div id="cart-items" class="cart-items">
+                    <!-- Cart items injected here -->
+                    <div class="empty-cart-msg">Your cart is empty.</div>
+                </div>
+            </div>
+
+            <div class="cart-footer">
+                <div class="cart-summary">
+                    <div class="summary-row">
+                        <span>Subtotal</span>
+                        <span id="cart-subtotal">0.00 MAD</span>
+                    </div>
+                    <div class="summary-row total-row">
+                        <span>Total</span>
+                        <span id="cart-total">0.00 MAD</span>
+                    </div>
+                </div>
+
+                <form id="order-form" class="order-form hidden">
+                    <h3>Delivery Details</h3>
+                    <div class="form-group">
+                        <label>Order Type</label>
+                        <div class="toggle-group">
+                            <label class="radio-label">
+                                <input type="radio" name="orderType" value="delivery" checked> Delivery
+                            </label>
+                            <label class="radio-label">
+                                <input type="radio" name="orderType" value="pickup"> Pickup
+                            </label>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" id="customer-name" placeholder="Your Name (Optional)">
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" id="customer-phone" placeholder="Phone Number (Optional)">
+                    </div>
+                    <div class="form-group" id="address-group">
+                        <textarea id="customer-address" placeholder="Delivery Address (Required for delivery)" rows="2"></textarea>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="order-notes" placeholder="Notes (e.g. No onions)" rows="1"></textarea>
+                    </div>
+                </form>
+
+                <div class="cart-actions">
+                    <button id="checkout-btn" class="btn btn-primary full-width" disabled>
+                        Proceed to Checkout
+                    </button>
+                    <button id="send-whatsapp-btn" class="btn btn-whatsapp full-width hidden">
+                        Send Order on WhatsApp 📱
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div id="cart-overlay" class="cart-overlay"></div>
+
+        <!-- Toast Notification -->
+        <div id="toast" class="toast hidden">Item added to cart</div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

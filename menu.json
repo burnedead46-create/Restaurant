@@ -1,0 +1,65 @@
+[
+  {
+    "id": "b1",
+    "name": "Classic Cheeseburger",
+    "description": "Juicy beef patty, cheddar cheese, lettuce, tomato, house sauce.",
+    "category": "Burgers",
+    "price": 85.00,
+    "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=500&q=60",
+    "available": true
+  },
+  {
+    "id": "b2",
+    "name": "Double Bacon Burger",
+    "description": "Two beef patties, crispy bacon, cheddar, onion rings, BBQ sauce.",
+    "category": "Burgers",
+    "price": 110.00,
+    "image": "https://images.unsplash.com/photo-1594212699903-ec8a3eca50f5?auto=format&fit=crop&w=500&q=60",
+    "available": true
+  },
+  {
+    "id": "p1",
+    "name": "Margherita Pizza",
+    "description": "Tomato sauce, fresh mozzarella, basil, extra virgin olive oil.",
+    "category": "Pizza",
+    "price": 70.00,
+    "image": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=500&q=60",
+    "available": true
+  },
+  {
+    "id": "p2",
+    "name": "Pepperoni Feast",
+    "description": "Tomato sauce, mozzarella, double pepperoni.",
+    "category": "Pizza",
+    "price": 85.00,
+    "image": "https://images.unsplash.com/photo-1628840042765-356cda07504e?auto=format&fit=crop&w=500&q=60",
+    "available": true
+  },
+  {
+    "id": "s1",
+    "name": "Caesar Salad",
+    "description": "Romaine lettuce, croutons, parmesan, caesar dressing.",
+    "category": "Salads",
+    "price": 55.00,
+    "image": "https://images.unsplash.com/photo-1550304943-4f24f54ddde9?auto=format&fit=crop&w=500&q=60",
+    "available": true
+  },
+  {
+    "id": "d1",
+    "name": "Cola Zero",
+    "description": "330ml can, chilled.",
+    "category": "Drinks",
+    "price": 15.00,
+    "image": "https://images.unsplash.com/photo-1622483767028-3f66f32aef97?auto=format&fit=crop&w=500&q=60",
+    "available": true
+  },
+  {
+    "id": "d2",
+    "name": "Fresh Orange Juice",
+    "description": "Freshly squeezed.",
+    "category": "Drinks",
+    "price": 25.00,
+    "image": "https://images.unsplash.com/photo-1613478223719-2ab802602423?auto=format&fit=crop&w=500&q=60",
+    "available": true
+  }
+]
